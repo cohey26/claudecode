@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morning Bell - アラームアプリ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Morning Bell</h1>
+    </header>
+
+    <section class="clock-section">
+      <div class="current-time" id="currentTime">00:00:00</div>
+      <div class="current-date" id="currentDate"></div>
+    </section>
+
+    <section class="alarm-section">
+      <h2>アラームを設定</h2>
+      <div class="alarm-input-group">
+        <input type="time" id="alarmTime" />
+        <input type="text" id="alarmLabel" placeholder="ラベル (任意)" maxlength="30" />
+        <button id="addAlarmBtn" class="btn btn-primary">追加</button>
+      </div>
+    </section>
+
+    <section class="alarm-list-section">
+      <h2>アラーム一覧</h2>
+      <ul id="alarmList" class="alarm-list">
+        <li class="empty-state">アラームがありません</li>
+      </ul>
+    </section>
+  </div>
+
+  <div id="ringModal" class="modal hidden">
+    <div class="modal-content">
+      <div class="ring-icon">⏰</div>
+      <h2>アラーム!</h2>
+      <p id="ringLabel"></p>
+      <p id="ringTime" class="ring-time"></p>
+      <button id="dismissBtn" class="btn btn-primary">止める</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
